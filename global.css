@@ -13,6 +13,15 @@
    JavaScript adds the class "light" to <body>.
    Make a .light rule here that gives the SAME 6 variables light-mode colors. */
 
+.light {
+  --bg: #c8c1ec;
+  --card: #a7a0de;
+  --accent: #b30055;
+  --accent-2: #0092c2;
+  --highlight: #c29400;
+  --text: #0b0033;
+}
+
 
 * {
   box-sizing: border-box;
