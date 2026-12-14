@@ -193,14 +193,24 @@ banner.addEventListener("dblclick", hideBanner);
 const playerCard = document.querySelector(".player-card");
 const ticketMachine = document.createElement
 
+// week 2 day 1
 
+const requestForm = document.getElementById("request-form");
+const nameInput = document.getElementById("request-name");
+const prizeInput = document.getElementById("request-prize");
+const requestList = document.getElementById("request-list");
 
+console.log(nameInput.value);
 
+const requestBoard = document.createElement("li");
+function sendRequest(event) {
+    event.preventDefault();
+    console.log("Request sent!");
+    requestBoard.textContent = `${nameInput.value} wants the ${prizeInput.value}`;
+    requestForm.classList.add("requestBoard");
+    requestList.append(requestBoard);
 
-
-
-
-
-
-
+    nameInput.value = "";
+}
+requestForm.addEventListener("submit", sendRequest);
 
